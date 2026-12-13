@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Card Wars</title>
+<style>/*sheet*/</style>
+<script>function deal(){/*play*/}</script>
+</head>
+<body>
+<div id="loading" role="status">Dealing the cards…</div>
+<main inert aria-label="Card Wars">
+<div id="scene">
+<div id="viewport"><canvas aria-label="3D table. Drag to orbit, Shift-drag to pan, scroll to zoom."></canvas>
+<div id="targets" aria-label="Board lanes"></div></div>
+<div id="score"><b>Card Wars</b><span id="points"></span><small id="round"></small></div>
+<nav>
+<button id="camera" title="Change camera (C) · Shift-drag to pan · Home resets" aria-label="Change camera"></button>
+<button id="sound" aria-label="Mute sound"></button>
+<button id="help" aria-label="How to play">?</button>
+<button id="again" aria-label="Restart match"></button>
+</nav>
+<button id="viewName" aria-label="Reset camera" title="Return to the table view" hidden></button>
+<div id="caption" role="status" aria-live="polite"></div>
+<div id="hand" aria-label="Your cards"></div>
+<div id="controls"><button id="undo" aria-label="Undo last play"></button><button id="go">Fight</button></div>
+</div>
+</main>
+<div id="shade" hidden><section role="dialog" aria-modal="true" aria-labelledby="title"><h2 id="title"></h2><div id="copy"></div><footer></footer></section></div>
+<script>deal()</script>
+<script id="renderer" type="text/plain">/*world*/</script>
+<script>window.startTable(document.getElementById('renderer').textContent)</script>
+</body>
+</html>

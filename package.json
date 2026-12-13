@@ -1,0 +1,8 @@
+{
+  "name": "card-wars-room",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {"build":"bun pack.js","start":"bun serve.js"},
+  "dependencies": {"three":"0.170.0"}
+}
